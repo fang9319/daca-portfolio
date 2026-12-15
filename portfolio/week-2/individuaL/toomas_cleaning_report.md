@@ -1,0 +1,4 @@
+- **Copies.** 5116 rows are copies, 10118 invoices are real.
+- **Missing values.380 customers have no email. Some Annas have two emails, and both could be correct. Some Annas have one email and one NULL, in which case, the first one should be kept.
+- **Spelling and dates. 54 spellings of city names are there, and 12 real cities. 50 dates are wrong.
+- **Recommendation.** We should clean the data first before conducting any analysis, because wrong data leads to wrong results.
